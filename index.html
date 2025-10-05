@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+        integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body>
+    <!-- Particle Background -->
+    <div class="background">
+        <canvas id="particleCanvas"></canvas>
+    </div>
+
+    <!-- Header Section -->
+    <header>
+        <nav>
+            <a href="#" class="logo_link">
+                <h1 class="logo">Jessica Fredin</h1>
+            </a>
+            <ul>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2><span class="glow">Hello, I’m Jessica Fredin</span></h2>
+        <p>Transforming Ideas into Interactive Digital Experiences</p>
+        <button class="cta-button" onclick="document.getElementById('projects').scrollIntoView({ behavior: 'smooth' })">
+            View My Projects
+        </button>
+    </section>
+
+    <!-- Swoosh -->
+    <div class="swoosh-container">
+        <!-- <svg class="swoosh" viewBox="0 0 1280 400" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 300 C200 50, 500 350, 800 150 S1280 250, 1280 380" stroke="url(#gradient)" stroke-width="10"
+                fill="none" filter="url(#glow)" />
+            <defs>
+                <linearGradient id="gradient" x1="0%" y1="50%" x2="100%" y2="50%">
+                    <stop offset="0%" style="stop-color:#5CC0FF; stop-opacity:1" />
+                    <stop offset="50%" style="stop-color:#1A73E8; stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#002244; stop-opacity:1" />
+                </linearGradient>
+                <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+                    <feGaussianBlur stdDeviation="10" result="coloredBlur" />
+                    <feMerge>
+                        <feMergeNode in="coloredBlur" />
+                        <feMergeNode in="SourceGraphic" />
+                    </feMerge>
+                </filter>
+            </defs>
+        </svg> -->
+
+        <svg width="1512" height="476" viewBox="0 0 1512 476" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_5_5)">
+                <g filter="url(#filter0_f_5_5)">
+                    <path d="M-36 357C209.625 59.5 578.062 416.5 946.5 178.5C1314.94 -59.5 1536 297.5 1536 452.2"
+                        stroke="url(#paint0_linear_5_5)" stroke-width="12" />
+                </g>
+                <g filter="url(#filter1_f_5_5)">
+                    <path d="M-36 416.5C332.437 119 700.875 476 1069.31 214.2C1437.75 -47.6 1536 357 1536 476"
+                        stroke="url(#paint1_linear_5_5)" stroke-width="8" />
+                </g>
+            </g>
+            <defs>
+                <filter id="filter0_f_5_5" x="-64.6268" y="68.9289" width="1630.63" height="407.271"
+                    filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                    <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+                    <feGaussianBlur stdDeviation="12" result="effect1_foregroundBlur_5_5" />
+                </filter>
+                <filter id="filter1_f_5_5" x="-62.5129" y="99.6795" width="1626.51" height="400.321"
+                    filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                    <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+                    <feGaussianBlur stdDeviation="12" result="effect1_foregroundBlur_5_5" />
+                </filter>
+                <linearGradient id="paint0_linear_5_5" x1="-36" y1="17762.5" x2="157164" y2="17762.5"
+                    gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#1A73E8" />
+                    <stop offset="0.5" stop-color="#5CC0FF" />
+                    <stop offset="1" stop-color="#003366" />
+                </linearGradient>
+                <linearGradient id="paint1_linear_5_5" x1="-36" y1="17543.7" x2="157164" y2="17543.7"
+                    gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#1A73E8" />
+                    <stop offset="0.5" stop-color="#5CC0FF" />
+                    <stop offset="1" stop-color="#003366" />
+                </linearGradient>
+                <clipPath id="clip0_5_5">
+                    <rect width="1572" height="476" fill="white" transform="translate(-36)" />
+                </clipPath>
+            </defs>
+        </svg>
+    </div>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <h2>Skills</h2>
+        <div class="skill-categories">
+
+            <div class="skill-category">
+                <h3>Frontend Development</h3>
+                <div class="skill-cards">
+                    <div class="skill-card">HTML5 & CSS3</div>
+                    <div class="skill-card">JavaScript</div>
+                    <div class="skill-card">React</div>
+                    <div class="skill-card">UI/UX Design</div>
+                    <div class="skill-card">Figma</div>
+                    <!-- <div class="skill-card">Responsive Design</div>
+                    <div class="skill-card">Web Accessibility</div> -->
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>Backend Development</h3>
+                <div class="skill-cards">
+                    <div class="skill-card">Node.js & Express</div>
+                    <div class="skill-card">C# & ASP.NET</div>
+                    <div class="skill-card">RESTful APIs</div>
+                    <!-- <div class="skill-card">SQL & Databases</div> -->
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>Databases</h3>
+                <div class="skill-cards">
+                    <div class="skill-card">MySQL & PostgreSQL</div>
+                    <div class="skill-card">Database Design</div>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>Development Tools</h3>
+                <div class="skill-cards">
+                    <div class="skill-card">Git & GitHub</div>
+                    <div class="skill-card">Visual Studio & VS Code</div>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>Other Skills</h3>
+                <div class="skill-cards">
+                    <div class="skill-card">UML Diagrams</div>
+                    <div class="skill-card">Search Engine Optimization (SEO)</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- <section id="skills" class="skills-section">
+        <h2>Skills</h2>
+        <div class="skill-categories">
+    
+            <div class="skill-category">
+                <h3>Frontend Development</h3>
+                <div class="skill-cards">
+                    <div class="skill-card"><i class="fas fa-code"></i> HTML5 & CSS3</div>
+                    <div class="skill-card"><i class="fab fa-js"></i> JavaScript (ES6+)</div>
+                    <div class="skill-card"><i class="fab fa-react"></i> React</div>
+                    <div class="skill-card"><i class="fas fa-mobile-alt"></i> Responsive Design</div>
+                    <div class="skill-card"><i class="fas fa-universal-access"></i> Web Accessibility</div>
+                </div>
+            </div>
+    
+            <div class="skill-category">
+                <h3>Backend Development</h3>
+                <div class="skill-cards">
+                    <div class="skill-card"><i class="fab fa-node-js"></i> Node.js & Express</div>
+                    <div class="skill-card"><i class="fas fa-server"></i> C# & ASP.NET Core</div>
+                    <div class="skill-card"><i class="fas fa-cogs"></i> RESTful APIs</div>
+                </div>
+            </div>
+    
+            <div class="skill-category">
+                <h3>Databases</h3>
+                <div class="skill-cards">
+                    <div class="skill-card"><i class="fas fa-database"></i> MySQL & PostgreSQL</div>
+                    <div class="skill-card"><i class="fas fa-database"></i> Database Design</div>
+                </div>
+            </div>
+    
+            <div class="skill-category">
+                <h3>Design & UX</h3>
+                <div class="skill-cards">
+                    <div class="skill-card"><i class="fab fa-figma"></i> Figma</div>
+                    <div class="skill-card"><i class="fas fa-paint-brush"></i> UI/UX Design</div>
+                    <div class="skill-card"><i class="fas fa-project-diagram"></i> Wireframing & Prototyping</div>
+                </div>
+            </div>
+    
+            <div class="skill-category">
+                <h3>Development Tools</h3>
+                <div class="skill-cards">
+                    <div class="skill-card"><i class="fab fa-git-alt"></i> Git & GitHub</div>
+                    <div class="skill-card"><i class="fas fa-code"></i> Visual Studio Code</div>
+                    <div class="skill-card"><i class="fas fa-laptop-code"></i> Visual Studio</div>
+                    <div class="skill-card"><i class="fas fa-project-diagram"></i> UML Diagrams</div>
+                </div>
+            </div>
+    
+            <div class="skill-category">
+                <h3>Other Skills</h3>
+                <div class="skill-cards">
+                    <div class="skill-card"><i class="fas fa-search"></i> SEO</div>
+                </div>
+            </div>
+    
+        </div>
+    </section> -->
+
+
+
+
+
+    <!-- Projects Section -->
+    <!-- <section id="projects" class="projects-section">
+        <h2>Projects</h2>
+        <div class="project-cards">
+            <div class="project-card glassmorphism " data-tilt><span>ReQuest</span></div>
+            
+            <div class="project-card glassmorphism" data-tilt><span>AccommodationDeluxe</span></div>
+            <div class="project-card glassmorphism" data-tilt><span>Cooksy</span></div>
+            <div class="project-card glassmorphism" data-tilt><span>Interest Calculator</span></div>
+            <div class="project-card glassmorphism" data-tilt><span>Project 5</span></div>            
+        </div>
+    </section> -->
+
+
+    <section id="projects" class="projects-section">
+        <h2>Projects</h2>
+        <div class="project-cards">
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="images/992shots_so-removebg-preview.png" alt="ReQuest App">
+                </div>
+                <div class="project-info">
+                    <h2 class="project-title">ReQuest</h2>
+                    <p class="project-description">
+                        ReQuest is a dynamic freelancing platform that connects <strong>helpers</strong> with those in
+                        need of
+                        quick solutions. Whether you're seeking assistance or offering expertise, ReQuest provides a
+                        <strong>seamless experience</strong> to get things done.
+                    </p>
+                    <div class="tech-stack">
+                        <span>Figma</span>
+                        <span>React</span>
+                        <span>Node.js</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="#" class="btn">GitHub</a>
+                        <a href="#" class="btn primary">Visit ↗</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="images/328shots_so-removebg-preview.png" alt="Project 2">
+                </div>
+                <div class="project-info">
+                    <h2 class="project-title">Project Name</h2>
+                    <p class="project-description">
+                        ReQuest is a dynamic freelancing platform that connects <strong>helpers</strong> with those in
+                        need of
+                        quick solutions. Whether you're seeking assistance or offering expertise, ReQuest provides a
+                        <strong>seamless experience</strong> to get things done.
+                    </p>
+                    <div class="tech-stack">
+                        <span>Vue.js</span>
+                        <span>Firebase</span>
+                        <span>Tailwind CSS</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="#" class="btn">GitHub</a>
+                        <a href="#" class="btn primary">Visit ↗</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2>Contact</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="cta-button contact-button">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <a href="#" class="footer_logo_link">
+                <h1 class="logo">Jessica Fredin</h1>
+            </a>
+            <div class="footer-links">
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+                <a href="about_me.html">About me</a>
+            </div>
+            <div class="social-icons">
+                <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+            <div class="footer-bottom">© 2024 Jessica Fredin. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <!-- Font Awesome for Icons -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/js/all.min.js"></script>
+
+
+    <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+</body>
+
+</html>
